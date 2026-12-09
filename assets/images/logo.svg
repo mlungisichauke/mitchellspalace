@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Mitchells Palace Logo">
+  <defs>
+    <linearGradient id="slateTile" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B4E63" />
+      <stop offset="55%" stop-color="#1E3A4C" />
+      <stop offset="100%" stop-color="#142A38" />
+    </linearGradient>
+    <linearGradient id="poolTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#0E9F9A" />
+    </linearGradient>
+    <linearGradient id="warmAmber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Slate Architectural Tile -->
+  <rect x="2" y="2" width="116" height="116" rx="24" fill="url(#slateTile)" />
+  <rect x="5.5" y="5.5" width="109" height="109" rx="20.5" fill="none" stroke="url(#poolTeal)" stroke-width="2.6" />
+
+  <!-- Warm Amber 3-Point Crown Accent -->
+  <path
+    d="M36 39 L45 25 L60 35 L75 25 L84 39 Z"
+    fill="url(#warmAmber)"
+  />
+
+  <!-- Crisp Pure White Architectural "M" Residence Mark -->
+  <path
+    d="M27 89 V47 L45 62 L60 46 L75 62 L93 47 V89"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="6.5"
+    stroke-linecap="square"
+    stroke-linejoin="miter"
+  />
+
+  <!-- Warm Amber Central Archway Door -->
+  <path
+    d="M52 89 V72 C52 67.6 55.6 64 60 64 C64.4 64 68 67.6 68 72 V89 Z"
+    fill="url(#warmAmber)"
+  />
+
+  <!-- Fresh Pool Teal Foundation Bar -->
+  <rect x="23" y="92" width="74" height="4.5" rx="2.25" fill="url(#poolTeal)" />
+</svg>

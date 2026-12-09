@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace https://your-domain.co.za with your live domain once deployed
+Sitemap: https://your-domain.co.za/sitemap.xml
